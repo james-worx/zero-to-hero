@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "zero-to-hero",
+  "description": "An all-in-one suite for taking a raw project repo to production-ready: automated releases, git/commit conventions, secrets hygiene, deployment config, and code-quality cleanup.",
+  "owner": {
+    "name": "james-worx"
+  },
+  "plugins": [
+    {
+      "name": "zero-to-hero",
+      "source": "./plugins/zero-to-hero",
+      "description": "Audit any repo against a production-readiness checklist and implement the gaps — semantic-release, Conventional Commits, env/secrets hygiene, CI/CD, deployment config, and code-quality fixes.",
+      "category": "workflow",
+      "author": {
+        "name": "james-worx"
+      }
+    }
+  ]
+}

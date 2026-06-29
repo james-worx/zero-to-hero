@@ -1,0 +1,8 @@
+{
+  "name": "zero-to-hero",
+  "version": "1.0.0",
+  "description": "Audit any repo against a production-readiness checklist and implement the gaps — semantic-release, Conventional Commits, env/secrets hygiene, CI/CD, deployment config, and code-quality fixes. Framework-agnostic.",
+  "author": {
+    "name": "james-worx"
+  }
+}
